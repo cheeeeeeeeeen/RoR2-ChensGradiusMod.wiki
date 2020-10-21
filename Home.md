@@ -1,5 +1,5 @@
 # Mod API
-This wiki will contain useful API if ever a mod creator also wants their custom entities to be supported with the Options/Multiples.
+This wiki will contain useful API if ever a mod creator also wants their custom entities to be supported with the Options/Multiples. If you have questions, contact Chen. Contact can be found in the README.
 
 ### Chen.GradiusMod.GradiusOption.FireForAllOptions(entityState, needTarget, actionToRun)
 
