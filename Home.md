@@ -1,14 +1,13 @@
 # Mod API
 This wiki will contain useful API if ever a mod creator also wants their custom entities to be supported with the Options/Multiples. Just add this mod as a soft dependency, and add this mod's DLL file as a project dependency. If you have questions, contact Chen. Contact can be found in the README.
 
-### Chen.GradiusMod.GradiusOption.FireForAllOptions(entityState, needTarget, actionToRun)
+### Chen.GradiusMod.GradiusOption.FireForAllOptions(entityState, actionToRun)
 
 Loops through all the Options of the minion.
 
 | Name | Description |
 | ---- | ----------- |
 | entityState | *EntityStates.BaseState*<br>The state of the of which the attack was made. |
-| needTarget | *System.Boolean*<br>True will query the target to the input in actionToRun. False will not query and assign null on target for the input. |
 | actionToRun | *System.Action{UnityEngine.GameObject,Chen.GradiusMod.OptionBehavior,UnityEngine.GameObject}*<br>An action to execute for each Option. The inputs are as follows: GameObject option, OptionBehavior behavior, GameObject target. |
 
 ### Chen.GradiusMod.GradiusOption.LoopAllMinions(ownerMaster, actionToRun)
