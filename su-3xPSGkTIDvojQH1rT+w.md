@@ -1,4 +1,4 @@
-### [Chen.GradiusMod](./neHTXX+yFsk1RpXqjkv9zg.md 'Chen.GradiusMod').[GradiusOption](./RwcUdzMZ2GhU3X3ywDzKbQ.md 'Chen.GradiusMod.GradiusOption')
+### [Chen.GradiusMod](./neHTXX+yFsk1RpXqjkv9zg 'Chen.GradiusMod').[GradiusOption](./RwcUdzMZ2GhU3X3ywDzKbQ 'Chen.GradiusMod.GradiusOption')
 ## GradiusOption.SetRotateOptionMultiplier(string, float) Method
 Sets the rotation multiplier for a minion type. This multiplier affects the distance and speed of rotation.  
 ```csharp

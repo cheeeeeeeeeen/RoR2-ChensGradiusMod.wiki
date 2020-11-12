@@ -1,4 +1,4 @@
-### [Chen.GradiusMod](./neHTXX+yFsk1RpXqjkv9zg.md 'Chen.GradiusMod').[GradiusOption](./RwcUdzMZ2GhU3X3ywDzKbQ.md 'Chen.GradiusMod.GradiusOption')
+### [Chen.GradiusMod](./neHTXX+yFsk1RpXqjkv9zg 'Chen.GradiusMod').[GradiusOption](./RwcUdzMZ2GhU3X3ywDzKbQ 'Chen.GradiusMod.GradiusOption')
 ## GradiusOption.SupportMinionType(string) Method
 Adds a support for a minion for them to gain Options.  
 ```csharp

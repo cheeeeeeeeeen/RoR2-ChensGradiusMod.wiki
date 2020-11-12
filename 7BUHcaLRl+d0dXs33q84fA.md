@@ -1,4 +1,4 @@
-### [Chen.GradiusMod](./neHTXX+yFsk1RpXqjkv9zg.md 'Chen.GradiusMod').[GradiusOption](./RwcUdzMZ2GhU3X3ywDzKbQ.md 'Chen.GradiusMod.GradiusOption')
+### [Chen.GradiusMod](./neHTXX+yFsk1RpXqjkv9zg 'Chen.GradiusMod').[GradiusOption](./RwcUdzMZ2GhU3X3ywDzKbQ 'Chen.GradiusMod.GradiusOption')
 ## GradiusOption.LoopAllMinions(RoR2.CharacterMaster, System.Action&lt;UnityEngine.GameObject&gt;) Method
 Loops through the all the minions of the owner.  
 ```csharp
