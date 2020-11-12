@@ -1,11 +1,11 @@
-### [Chen.GradiusMod](./Chen-GradiusMod 'Chen.GradiusMod').[GradiusOption](./Chen-GradiusMod-GradiusOption 'Chen.GradiusMod.GradiusOption')
+### [Chen.GradiusMod](./neHTXX+yFsk1RpXqjkv9zg.md 'Chen.GradiusMod').[GradiusOption](./RwcUdzMZ2GhU3X3ywDzKbQ.md 'Chen.GradiusMod.GradiusOption')
 ## GradiusOption.SetToRegularOptions(string) Method
 Lets the minion use Regular Options.  
 ```csharp
 public bool SetToRegularOptions(string masterName);
 ```
 #### Parameters
-<a name='Chen-GradiusMod-GradiusOption-SetToRegularOptions(string)-masterName'></a>
+<a name='kPci3W4Rqxa9aTj4f7LNDg'></a>
 `masterName` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The CharacterMaster name of the minion.  
   

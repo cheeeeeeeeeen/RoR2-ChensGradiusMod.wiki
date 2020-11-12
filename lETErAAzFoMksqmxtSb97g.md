@@ -1,11 +1,11 @@
-### [Chen.GradiusMod](./Chen-GradiusMod 'Chen.GradiusMod').[GradiusOption](./Chen-GradiusMod-GradiusOption 'Chen.GradiusMod.GradiusOption')
+### [Chen.GradiusMod](./neHTXX+yFsk1RpXqjkv9zg.md 'Chen.GradiusMod').[GradiusOption](./RwcUdzMZ2GhU3X3ywDzKbQ.md 'Chen.GradiusMod.GradiusOption')
 ## GradiusOption.SetToRotateOptions(string) Method
 Lets the minion use Rotate Options.  
 ```csharp
 public bool SetToRotateOptions(string masterName);
 ```
 #### Parameters
-<a name='Chen-GradiusMod-GradiusOption-SetToRotateOptions(string)-masterName'></a>
+<a name='H42GCGNiJslOV97ixomP3A'></a>
 `masterName` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The CharacterMaster name of the minion.  
   
