@@ -9,7 +9,7 @@ public bool SetRotateOptionOffset(string masterName, UnityEngine.Vector3 newValu
 `masterName` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 The CharacterMaster name of the minion.  
   
-<a name='tw8wxCfbbCXVFyo50R-dqw'></a>
+<a name='tw8wxCfbbCXVFyo50R+dqw'></a>
 `newValue` [UnityEngine.Vector3](https://docs.microsoft.com/en-us/dotnet/api/UnityEngine.Vector3 'UnityEngine.Vector3')  
 The offset value.  
   
