@@ -3,7 +3,7 @@ This wiki will contain useful API if ever a mod creator also wants their custom 
 
 To start, click [here to head on over to the **API Documentation**](https://cheeeeeeeeeen.github.io/RoR2-ChensGradiusMod/).
 
-Please do not mind the page names of the wiki. Just read the contents as they are more readable. The documentation is powered by [DefaultDocumentation](https://github.com/Doraku/DefaultDocumentation).
+The documentation is powered by [DefaultDocumentation](https://github.com/Doraku/DefaultDocumentation).
 
 ### References
 The mod itself uses the API to implement the **Beam Drone** (`LaserDrone1`) which is a custom entity along with its custom attack (`FireLaser`). This custom drone also has Option Support. Use it for reference on using the API.
