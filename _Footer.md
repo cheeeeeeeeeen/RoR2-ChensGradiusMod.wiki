@@ -1,1 +1,1 @@
-[Home](./Home 'Home') | [API Documentation](./neHTXX+yFsk1RpXqjkv9zg 'Chen.GradiusMod') | [Contact](https://github.com/cheeeeeeeeeen/RoR2-ChensGradiusMod#contact--support)
+[Home](./Home 'Home') | [API Documentation](https://cheeeeeeeeeen.github.io/RoR2-ChensGradiusMod/) | [Contact](https://github.com/cheeeeeeeeeen/RoR2-ChensGradiusMod#contact--support)

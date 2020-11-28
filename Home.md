@@ -1,7 +1,7 @@
 # Mod API
 This wiki will contain useful API if ever a mod creator also wants their custom entities to be supported with the Options/Multiples. Just add this mod as a soft dependency, and add this mod's DLL file as a project dependency. If you have questions, contact [**Chen**](https://github.com/cheeeeeeeeeen/RoR2-ChensGradiusMod#contact--support).
 
-To start, click [here to head on over to the **API Documentation**](./neHTXX+yFsk1RpXqjkv9zg 'Chen.GradiusMod').
+To start, click [here to head on over to the **API Documentation**](https://cheeeeeeeeeen.github.io/RoR2-ChensGradiusMod/).
 
 Please do not mind the page names of the wiki. Just read the contents as they are more readable. The documentation is powered by [DefaultDocumentation](https://github.com/Doraku/DefaultDocumentation).
 
