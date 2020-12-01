@@ -2,10 +2,11 @@
 
 1. Create and clone a fork.
 2. Open the `.csproj` file, or open the project's properties.
-3. Modify the Pre-build and Post-build events according to the correct paths in your Computer, or remove the events completely. If the game is installed in the default location of Steam and if **r2modman** is used as the mod manager, then there's no need to change anything.
+3. Modify the Pre-build and Post-build events according to your environment, or remove them completely.
 4. Create a new branch, then code your features or changes from there.
-5. Commit your changes and push it to your branch.
-6. Create a pull request from your branch to this repository's master branch.
+5. If you have additional custom assets, add them as separate bundles and register them by code appropriately.
+6. Commit your changes and push it to your branch.
+7. Create a pull request from your branch to this repository's master branch.
 
 ## Mod API for other Mod Creators
 This wiki will contain useful API if ever a mod creator also wants their custom entities to be supported with the Options/Multiples. Just add this mod as a dependency (either hard or soft), and add this mod's DLL file as a project dependency. If you have questions, contact [**Chen**](https://github.com/cheeeeeeeeeen/RoR2-ChensGradiusMod#contact--support).
@@ -18,7 +19,7 @@ The documentation is powered by [DefaultDocumentation](https://github.com/Doraku
 The mod itself uses the API to implement the **Beam Drone** (`LaserDrone1`) which is a custom entity along with its custom attack (`FireLaser`). This custom drone also has Option Support. Use it for reference on using the API.
 - Setting up the drone using the provided `DroneCatalog`
 ```csharp
-myCustomDronesList = DroneCatalog.Initialize("com.awesomemod.guid", someConfigFile);
+myCustomDronesList = DroneCatalog.Initialize("com.awesome.mod.guid", someConfigFile);
 DroneCatalog.SetupAll(myCustomDronesList);
 ```
 - Creating a custom drone class by inheriting `Drone`
