@@ -1,4 +1,5 @@
-- [Home](./Home 'Home')
+- [Home](./Home)
 - [API Documentation](https://cheeeeeeeeeen.github.io/RoR2-ChensGradiusMod/)
-- [Contact](https://github.com/cheeeeeeeeeen/RoR2-ChensGradiusMod#contact--support)
-- [Changelog](./Changelog 'Changelog')
+- [API References](./Quick-References)
+- [Contact](./Contact-&-Credits)
+- [Changelog](./Changelog)
