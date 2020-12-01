@@ -1,21 +1,21 @@
 ## Overview of the API
 The mod itself uses the API to implement the **Beam Drone** (`LaserDrone1`) which is a custom entity along with its custom attack (`FireLaser`). This custom drone also has Option Support. Use it for reference on using the API.
-- Setting up the drone using the provided `DroneCatalog`
+#### Setting up the drone using the provided `DroneCatalog`
 ```csharp
 myCustomDronesList = DroneCatalog.Initialize("com.awesome.mod.guid", someConfigFile);
 DroneCatalog.SetupAll(myCustomDronesList);
 ```
-- Creating a custom drone class by inheriting `Drone`
+#### Creating a custom drone class by inheriting `Drone`
 ```csharp
 public class MyCustomDrone : Drone<MyCustomDrone>
 ```
-- Accessing the instance of the singleton drone class
+#### Accessing the instance of the singleton drone class
 ```csharp
 // This will only work after DroneCatalog.Initialize() is done
 MyCustomDrone drone = MyCustomDrone.instance;
 drone.enabled; // true or false
 ```
-- Always use the base method when implementing the available virtual methods
+#### Always use the base method when implementing the available virtual methods
 ```csharp
 protected override void SetupConfig()
 {
@@ -30,7 +30,7 @@ protected override void PostSetup()
     base.PostSetup();
 }
 ```
-- Executing code for all the Options of a drone
+#### Executing code for all the Options of a drone
 ```csharp
 GradiusOption.instance.FireForAllOptions(droneBody, (option, behavior, target) =>
 {
