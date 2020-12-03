@@ -19,6 +19,7 @@
 - This drone shoots a continuous beam on its target.
 - The drone is accurate, however, it is weak at keeping its lock on consistently.
 - The drone will appear in Stage 3 and onwards.
+- The drone will spawn more in Sky Meadow.
 - Options also copy this drone's attacks.
 
 ![Laser Drone](https://puu.sh/GS59f.png)
@@ -26,4 +27,5 @@
 - A drone powered by this mod's API. Check the [documentation](https://cheeeeeeeeeen.github.io/RoR2-ChensGradiusMod/) on how to add your own custom drone.
 - The drone charges for a short amount of time, and then unleashes a strong laser attack, dealing huge amount of damage in an AoE.
 - The drone will appear in Stage 3 and onwards.
+- The drone will spawn more in Sky Meadow.
 - Options also copy this drone's attacks.
