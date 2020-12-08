@@ -32,7 +32,7 @@ protected override void PostSetup()
 ```
 #### Executing code for all the Options of a drone
 ```csharp
-GradiusOption.instance.FireForAllOptions(droneBody, (option, behavior, target) =>
+GradiusOption.instance.FireForAllOptions(droneBody, (option, behavior, target, direction) =>
 {
     new BulletAttack
     {
