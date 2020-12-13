@@ -1,3 +1,19 @@
+**2.2.10**
+- Fix a bug where the API refuses to create the singleton class of a custom drone.
+
+**2.2.9**
+- Update Compatibility API implementation with Aetherium for the breaking changes made.
+- Improve the Death States of Repurchasable Turrets. They used to die only when 12 seconds have passed.
+- Add a config option for modifying the Flame Drone's spawn weight on Scorched Acres and Abyssal Depths.
+
+**2.2.8**
+- Update the Compatibility API implementation according to the changes made to ChensClassicItems.
+
+**2.2.7**
+- Major changes in the project structure to follow the best practices.
+- This will make the code more readable for other contributors.
+- This will have a big impact for those who use this mod's API, but most likely on the namespaces. Check the documentation for correction references.
+
 **2.2.6**
 - Fix a bug where the Laser Drone would bug out if it has Options and the Options cannot target the enemy.
 - Integrate Queue Processors from ChensHelpers.
