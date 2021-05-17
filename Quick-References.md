@@ -61,7 +61,7 @@ GradiusOption.instance.FireForAllOptions(droneBody, (option, behavior, target, d
 public override OnEnter()
 {
     OptionBehavior behavior = option.GetComponent<OptionBehavior>();
-    behavior.data["MuzzleEffect"] = UnityEngine.Object.Instantiate(myPrefab);
+    behavior.unityData["MuzzleEffect"] = UnityEngine.Object.Instantiate(myPrefab);
     myPrefab.someField = true;
 }
 ```
@@ -71,7 +71,7 @@ public override FixedUpdate()
 {
     OptionBehavior behavior = option.GetComponent<OptionBehavior>();
     // Access the stored data for usage
-    GameObject myEffect = (GameObject)behavior.data["MuzzleEffect"];
+    GameObject myEffect = (GameObject)behavior.unityData["MuzzleEffect"];
     myEffect.someField = false;
 }
 ```
