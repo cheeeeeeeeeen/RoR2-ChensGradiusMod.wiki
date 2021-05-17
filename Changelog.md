@@ -1,3 +1,18 @@
+**3.1.0**
+- Add Gradius Option support for Empathy Cores allied Solus probes!
+- Integrate ReplaceModel from ChensHelpers, as well as implement changes made by it.
+
+**3.0.2**
+- Remove DEBUG!
+
+**3.0.1**
+- Improve the custom drone attacks due to how vanilla AI acts wonky.
+- Fix a bad bug where null reference exceptions were raised.
+- The bug the causes null reference exceptions were caused by invisible broken models.
+
+**3.0.0**
+- Update the mod so that it works after the anniversary update.
+
 **2.2.11**
 - Fix a fatal bug where Options do not work with the new Effects system of Option Behavior.
 - Slightly raise the Interactable corpse of Beam Drone so it can still be at least be visible.
