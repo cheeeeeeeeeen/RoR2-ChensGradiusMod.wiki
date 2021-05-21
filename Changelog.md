@@ -1,3 +1,12 @@
+**3.1.2**
+- Add config options for Empathy Cores.
+- Readjust Turret interactable spawn so that when they get decommissioned, the interactable will spawn properly.
+- Optimize some parts of the code so that it is more readable.
+
+**3.1.1**
+- Fix bugs regarding the effects for the allied Solus probes' Options.
+- Add more safe checks within the code to avoid exceptions.
+
 **3.1.0**
 - Add Gradius Option support for Empathy Cores allied Solus probes!
 - Integrate ReplaceModel from ChensHelpers, as well as implement changes made by it.
