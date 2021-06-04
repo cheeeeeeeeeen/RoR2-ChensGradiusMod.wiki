@@ -20,4 +20,4 @@ The documentation is powered by [DefaultDocumentation](https://github.com/Doraku
 
 ## Features of the mod
 
-Adds **Gradius' Option**, the ultimate weapon from the Gradius Federation. 2 custom drones are also added, which are powered by this mod's API. More information can be found in the [Features](./Features) page.
+Adds **Gradius' Option**, the ultimate weapon from the Gradius Federation, as well as the seed form of it. 2 custom drones are also added, which are powered by this mod's API. More information can be found in the [Features](./Features) page.
