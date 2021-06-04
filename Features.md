@@ -12,6 +12,14 @@
 - Equipment Drones will use the attached equipment depending on the number of Options/Multiples it has. This is configurable.
 - [Documentation](https://cheeeeeeeeeen.github.io/RoR2-ChensGradiusMod/) is available for other mod creators.
 
+![Gradius' Option Seed](https://puu.sh/HLj6S.png)
+**Gradius' Option Seed**
+- A new Green Item added to Risk of Rain 2. Upon acquiring this item, 2 Option Seeds will spawn for the player. They will duplicate the survivor's attacks for a % of damage dealt.
+- The Option Seed is a fragment of the completed version of it. While it is in its younger stage, it is more organic than mechanical.
+- Only offensive skills of vanilla survivors can be duplicated.
+- The API makes it possible to implement customized skill behavior, even with non-offensive ones.
+- Documentation is available for other mod creators with modded survivors. Check the [wiki](https://github.com/cheeeeeeeeeen/RoR2-ChensGradiusMod/wiki).
+
 ## Drones
 ![Beam Drone](https://puu.sh/GQz08.png)
 **Beam Drone**
