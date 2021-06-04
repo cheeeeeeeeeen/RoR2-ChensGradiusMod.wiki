@@ -1,3 +1,6 @@
+**3.2.0**
+- Implement Option Seed, a fragment of Gradius' Option.
+
 **3.1.2**
 - Add config options for Empathy Cores.
 - Readjust Turret interactable spawn so that when they get decommissioned, the interactable will spawn properly.
