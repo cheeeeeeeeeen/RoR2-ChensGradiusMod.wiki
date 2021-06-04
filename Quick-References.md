@@ -58,7 +58,7 @@ GradiusOption.instance.FireForAllOptions(droneBody, (option, behavior, target, d
 // ChargeState.cs
 // One may store effect data or child locators in OptionBehavior behavior through
 // the Data Dictionary so that they can be accessed in between states or classes
-public override OnEnter()
+private void OnEnter()
 {
     OptionBehavior behavior = option.GetComponent<OptionBehavior>();
     behavior.unityData["MuzzleEffect"] = UnityEngine.Object.Instantiate(myPrefab);
@@ -67,7 +67,7 @@ public override OnEnter()
 ```
 ```csharp
 // FiringState.cs
-public override FixedUpdate()
+private void FixedUpdate()
 {
     OptionBehavior behavior = option.GetComponent<OptionBehavior>();
     // Access the stored data for usage
