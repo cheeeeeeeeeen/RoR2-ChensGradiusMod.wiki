@@ -1,3 +1,13 @@
+**3.3.1**
+- Fix a bug where some of the features of the Artifact of Machines are still enabled even though it is disabled on a run.
+
+**3.3.0**
+- Implement Artifact of Machines.
+
+**3.2.1**
+- Add more config options for Option Seeds, mainly aesthetics.
+- Add Option Seed config to make them stay statically instead of rotating.
+
 **3.2.0**
 - Implement Option Seed, a fragment of Gradius' Option.
 
