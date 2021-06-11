@@ -37,3 +37,12 @@
 - The drone will appear in Stage 3 and onwards.
 - The drone will spawn more in Sky Meadow.
 - Options also copy this drone's attacks.
+
+![Artifact of Machines](https://puu.sh/HO6hC.png)
+**Artifact of Machines**
+- An artifact added to Risk of Rain 2. Survivors will have a TC-280 Prototype drone when they spawn. Enemies, however, will also get drones.
+- The Bacterian essence has drifted towards the embrace of the Planet. The Bulwark deemed it dangerous, and thus keeping it sealed in an artifact.
+- No more drones can be repurchased when this artifact is active.
+- When the owner dies, the drones will be decommissioned as well.
+- Enemy drones will also have Gradius' Option if the Artifact of Evolution gives the item to the enemy.
+- Configure Gradius' Option so that it is not blacklisted.
