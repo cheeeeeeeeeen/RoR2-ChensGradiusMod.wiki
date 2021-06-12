@@ -1,3 +1,6 @@
+**3.3.2**
+- Fix a bug in Artifact of Machines where Engineer Turrets also commit suicide when limit is reached, which affects all minions and destroys minions.
+
 **3.3.1**
 - Fix a bug where some of the features of the Artifact of Machines are still enabled even though it is disabled on a run.
 
