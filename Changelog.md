@@ -1,3 +1,7 @@
+**3.3.3**
+- Update the mod so that it is fully compatible with the latest TILER2 update.
+- Minor adjustments in config options.
+
 **3.3.2**
 - Fix a bug in Artifact of Machines where Engineer Turrets also commit suicide when limit is reached, which affects all minions and destroys minions.
 
