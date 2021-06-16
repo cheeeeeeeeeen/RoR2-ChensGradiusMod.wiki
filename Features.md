@@ -1,5 +1,4 @@
 ## Items
-
 ![Gradius' Option](https://puu.sh/GBI6M.png)
 **Gradius' Option**
 - A new Red Item added to Risk of Rain 2. Upon receiving this item, all owned drones of the receiver will gain an Option/Multiple for each stack.
@@ -38,6 +37,7 @@
 - The drone will spawn more in Sky Meadow.
 - Options also copy this drone's attacks.
 
+## Artifacts
 ![Artifact of Machines](https://puu.sh/HO6hC.png)
 **Artifact of Machines**
 - An artifact added to Risk of Rain 2. Survivors will have a TC-280 Prototype drone when they spawn. Enemies, however, will also get drones.
@@ -46,3 +46,11 @@
 - When the owner dies, the drones will be decommissioned as well.
 - Enemy drones will also have Gradius' Option if the Artifact of Evolution gives the item to the enemy.
 - Configure Gradius' Option so that it is not blacklisted.
+
+## Other Features
+
+- Emergency Drone's Null Exception Reference fix. Configurable to be turned off.
+- Allows all drones to be repurchaseable. Configurable.
+- Allows an Equipment Drone to have a chance to drop its equipment upon being destroyed. Configurable.
+- Makes the Flame Drones spawn more in Abyssal Depths. Config options also offer to allow Flame Drones to spawn more in Scorched Acres.
+- Changes vanilla drone behaviors to be smarter, eliminating the problem of them attacking their own owners. Configurable to be turned off.
