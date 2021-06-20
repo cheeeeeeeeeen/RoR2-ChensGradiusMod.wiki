@@ -10,6 +10,9 @@ DroneCatalog.SetupAll(myCustomDronesList);
 #### Creating a custom drone class by inheriting `Drone`
 ```csharp
 public class MyCustomDrone : Drone<MyCustomDrone>
+{
+    // Implementation
+}
 ```
 
 #### Accessing the instance of the singleton drone class
@@ -114,4 +117,24 @@ private void FixedUpdate()
         GameObject myEffect = (GameObject)behavior.unityData["MuzzleEffect"];
     });
 }
+```
+
+#### Implementing `DroneDeathBehavior` for a Custom Drone
+```csharp
+public class MyDroneDeathState : DroneDeathState
+{
+    // Implement the abstract class and methods
+    protected override bool SpawnInteractable { get; set; } = MyCustomDrone.instance.canBeRepurchased;
+    protected override InteractableSpawnCard GetInteractableSpawnCard => MyCustomDrone.instance.interactableSpawnCard;
+}
+```
+```csharp
+// Assign the state to the custom drone's CharacterDeathBehavior Component
+GameObject droneBodyPrefab = MyCustomDrone.instance.droneBodyObject;
+droneBodyPrefab.GetComponent<CharacterDeathBehavior>().deathState = new SerializableEntityStateType(typeof(MyDroneDeathState));
+
+// Or just use the extension method provided
+CharacterMaster master = MyCustomDrone.instance.droneMaster;
+master.AssignDeathBehavior(typeof(MyDroneDeathState));
+
 ```
