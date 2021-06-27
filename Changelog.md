@@ -1,3 +1,11 @@
+**3.3.10**
+- Recompile the code so that it properly registers dependencies.
+- There's no change from 3.3.9 really. Just a hope that it fixes an issue for somebody with a dependency error.
+
+**3.3.9**
+- Improve Option Seed Behavior by not letting generated attacks hit the owner, the weapon or the Options themselves.
+- Add an API for easily filtering the owners from the hit registration of the attacks.
+
 **3.3.8**
 - Fix a bad logic in Seed Behavior which causes it to self-destruct.
 - Add API for adjusting rotational radius on the Option Seed.
