@@ -1,3 +1,18 @@
+**3.4.1**
+- Implement Arms Race support for Psy Drones.
+- Fix a bug regarding double damage in multiplayer.
+
+**3.4.0**
+- Implement Psy Drones, a powerful weapon from a different timeline.
+- Allow the other custom drones from this mod to benefit from attack speed bonuses.
+- Fix a very bad bug where the Health Components of custom drones aren't properly assigned.
+- Actually add a config option for custom drones to be repurchaseable.
+- Integrate breaking changes from Chen's Helpers.
+
+**3.3.11**
+- Update the mod so that it works after the breaking changes of Chen's Helpers.
+- Implement a new API for a shortcut way to setup custom broken drone models.
+
 **3.3.10**
 - Recompile the code so that it properly registers dependencies.
 - There's no change from 3.3.9 really. Just a hope that it fixes an issue for somebody with a dependency error.
