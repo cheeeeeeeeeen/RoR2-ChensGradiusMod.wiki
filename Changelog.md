@@ -1,3 +1,20 @@
+**3.5.2**
+- Update references to fetch the new R2API and the new DirectorAPI changes.
+
+**3.5.1**
+- Get rid of deprecation.
+- Remove tests to reduce complexity for new maintainers.
+
+**3.5.0**
+- Update the code so that it works with the latest version.
+- The code still has deprecation warnings.
+
+**3.4.5**
+- Fix a bug where Empathy Core minions and Carbonizer Turrets have huge proc coefficients due to bad computation.
+
+**3.4.4**
+- Integrate with Aetherium's Engineers Toolbelt for custom drone support from this mod.
+
 **3.4.3**
 - Properly apply HGStandard Shaders to the mod assets. They should look better now.
 - Properly add smoke broken effect for each Psy Drone.
