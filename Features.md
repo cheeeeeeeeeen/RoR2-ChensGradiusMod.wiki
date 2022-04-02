@@ -37,6 +37,16 @@
 - The drone will spawn more in Sky Meadow.
 - Options also copy this drone's attacks.
 
+![Psy Drone Red](https://puu.sh/HUKs0.png) ![Psy Drone Green](https://puu.sh/HUKrZ.png)
+**Psy Drones**
+- A drone powered by this mod's API. Check the [wiki](https://github.com/cheeeeeeeeeen/RoR2-ChensGradiusMod/wiki).
+- Each drone unleashes strong and unique laser attacks.
+- The drones can be bought as one.
+- If one of them is destroyed, the other will also be decommissioned.
+- Upon being destroyed, the first one to make contact with the map will spawn the interactable again if it is configured to be repurchaseable.
+- The drones may appear as soon as in Stage 1, but it is expensive.
+- Options also copy each drone's attacks, although not completely.
+
 ## Artifacts
 ![Artifact of Machines](https://puu.sh/HQkF4.png)
 **Artifact of Machines**
